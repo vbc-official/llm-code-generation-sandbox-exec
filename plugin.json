@@ -1,0 +1,17 @@
+{
+  "name": "llm-code-generation-sandbox-exec",
+  "displayName": "Sandboxed Code Generation, Linting, and Test-Verified Self-Repair (Sinh mã trong Sandbox, Lint và tự sửa lỗi có kiểm chứng Test)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-code-generation-sandbox-exec",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Sandboxed Code Generation, Linting, and Test-Verified Self-Repair | Sinh mã trong Sandbox, Lint và tự sửa lỗi có kiểm chứng Test - Triển khai vòng lặp sinh mã và tự động gỡ lỗi LLM an",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-code-generation-sandbox-exec (Sinh mã trong Sandbox, Lint và tự sửa lỗi có kiểm chứng Test) to my current task",
+    "Validate inputs and checklist for llm-code-generation-sandbox-exec"
+  ]
+}
